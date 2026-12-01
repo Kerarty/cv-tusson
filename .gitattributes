@@ -1,0 +1,6 @@
+# Нормализация переводов строк: в репозитории LF, на Windows — как удобно
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.woff binary
+*.woff2 binary
