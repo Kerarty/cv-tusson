@@ -1,55 +1,80 @@
-/* QA-смена: вкладки-шаги + мобильное меню. Без зависимостей. */
+/* Резюме: вкладки (смена + артефакты), фильтр сверки, мобильное меню.
+   Без зависимостей, без сборки. */
 (function () {
   "use strict";
 
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-  var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute("aria-controls")); });
+  /* ---------- Универсальные вкладки ----------
+     Работает для двух независимых групп: #shift (шаги) и #artifacts (артефакты).
+     Клавиатура: стрелки, Home, End; Enter/Space на кнопке. */
+  function initTabs(rootSelector) {
+    var root = document.querySelector(rootSelector);
+    if (!root) return;
 
-  function select(index, focusPanel) {
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
+    if (!tabs.length) return;
+
+    function panelsOf() {
+      return tabs.map(function (t) {
+        return document.getElementById(t.getAttribute("aria-controls"));
+      });
+    }
+
+    function select(index) {
+      var panels = panelsOf();
+      tabs.forEach(function (tab, i) {
+        var on = i === index;
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.tabIndex = on ? 0 : -1;
+        if (panels[i]) panels[i].hidden = !on;
+      });
+    }
+
     tabs.forEach(function (tab, i) {
-      var on = i === index;
-      tab.setAttribute("aria-selected", on ? "true" : "false");
-      tab.tabIndex = on ? 0 : -1;
-      if (panels[i]) panels[i].hidden = !on;
+      tab.addEventListener("click", function () { select(i); });
+
+      tab.addEventListener("keydown", function (e) {
+        var last = tabs.length - 1;
+        var next = null;
+
+        if (e.key === "ArrowDown" || e.key === "ArrowRight") next = i === last ? 0 : i + 1;
+        else if (e.key === "ArrowUp" || e.key === "ArrowLeft") next = i === 0 ? last : i - 1;
+        else if (e.key === "Home") next = 0;
+        else if (e.key === "End") next = last;
+
+        if (next !== null) {
+          e.preventDefault();
+          select(next);
+          tabs[next].focus();
+        }
+      });
     });
-    if (focusPanel && panels[index]) panels[index].focus();
   }
 
-  tabs.forEach(function (tab, i) {
-    tab.addEventListener("click", function () { select(i, false); });
+  initTabs("#shift");
+  initTabs("#artifacts");
 
-    tab.addEventListener("keydown", function (e) {
-      var last = tabs.length - 1;
-      var next = null;
+  /* ---------- Фильтр сверки ---------- */
+  var filters = document.querySelectorAll(".filter");
+  var rows = document.querySelectorAll(".tbl-match tbody tr");
 
-      if (e.key === "ArrowDown" || e.key === "ArrowRight") next = i === last ? 0 : i + 1;
-      else if (e.key === "ArrowUp" || e.key === "ArrowLeft") next = i === 0 ? last : i - 1;
-      else if (e.key === "Home") next = 0;
-      else if (e.key === "End") next = last;
+  filters.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var want = btn.getAttribute("data-filter");
 
-      if (next !== null) {
-        e.preventDefault();
-        select(next, false);
-        tabs[next].focus();
-      }
+      filters.forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle("is-on", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+
+      rows.forEach(function (row) {
+        var status = row.getAttribute("data-status");
+        row.hidden = want !== "all" && status !== want;
+      });
     });
   });
 
-  // Вертикальный список на десктопе — стрелки вверх/вниз, но горизонтальные тоже работают.
-  var list = document.querySelector('[role="tablist"]');
-  if (list) {
-    list.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") {
-        var active = document.activeElement;
-        if (active && active.getAttribute("role") === "tab") {
-          e.preventDefault();
-          active.click();
-        }
-      }
-    });
-  }
-
-  // Мобильное меню
+  /* ---------- Мобильное меню ---------- */
   var burger = document.querySelector(".burger");
   var mnav = document.getElementById("mnav");
 

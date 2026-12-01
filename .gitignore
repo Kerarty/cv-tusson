@@ -2,17 +2,14 @@
 Thumbs.db
 desktop.ini
 
-# локальные превью и рабочие файлы
+# рабочие файлы
 .scratch/
-shots/*.png
-!shots/1440-full.png
-!shots/390-full.png
+.patch/
 
 # редакторы
 .vscode/
 .idea/
 *.swp
 
-# node (скрипты скриншотов без зависимостей, но на всякий случай)
 node_modules/
 npm-debug.log*

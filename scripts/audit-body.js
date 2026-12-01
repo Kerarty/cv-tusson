@@ -64,7 +64,7 @@
     tapIssues,
     h1Count: document.querySelectorAll('h1').length,
     headingSkips,
-    imgsWithoutAlt: imgs.filter(i => !i.hasAttribute('alt')).length,
+    imgsWithoutAlt: imgs.filter(i => !i.hasAttribute('alt') || !i.getAttribute('alt').trim()).length,
     imgCount: imgs.length,
     jsErrors: window.__errs || [],
   });

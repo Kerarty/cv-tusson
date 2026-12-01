@@ -3,9 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>План интерактивного резюме — QA Engineer в ТУССОН · Ярослав Кукар</title>
-<meta name="description" content="План интерактивного резюме под вакансию QA Engineer/Тестировщик в ООО «Туссон»: структура, сверка с требованиями, интерактив «одна QA-смена», честные статусы и сборка.">
+<title>Ярослав Кукар — QA Engineer · отклик в ТУССОН</title>
+<meta name="description" content="Интерактивное резюме тестировщика: одна QA-смена на публичном контуре ТУССОН, баг-репорт, чек-лист регресса и честная сверка с требованиями вакансии.">
 <meta name="theme-color" content="#2B6943">
+<meta property="og:title" content="Ярослав Кукар — QA Engineer">
+<meta property="og:description" content="Отклик в ООО «Туссон»: как я проверяю продукт, что вижу на публичном контуре и чем это подтверждается.">
+<meta property="og:type" content="profile">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -23,19 +26,19 @@
           <path d="M27 13v14" stroke="#fff" stroke-width="2.6" stroke-linecap="square"/>
         </svg>
       </span>
-      <span class="brand-text"><b>Кукар Ярослав</b><i>план резюме · QA Engineer</i></span>
+      <span class="brand-text"><b>Кукар Ярослав</b><i>QA Engineer · тестировщик</i></span>
     </a>
 
-    <nav class="nav" aria-label="Разделы плана">
-      <a href="#vacancy">Вакансия</a>
-      <a href="#style">Стиль</a>
-      <a href="#idea">Идея</a>
-      <a href="#structure">Структура</a>
-      <a href="#honesty">Честность</a>
-      <a href="#build">Сборка</a>
+    <nav class="nav" aria-label="Разделы резюме">
+      <a href="#task">Задача</a>
+      <a href="#shift">Смена</a>
+      <a href="#artifacts">Артефакты</a>
+      <a href="#work">Опыт</a>
+      <a href="#match">Сверка</a>
+      <a href="#contact">Контакты</a>
     </nav>
 
-    <a class="btn btn-solid top-cta" href="https://rabota.by/vacancy/139911525" target="_blank" rel="noopener">Открыть вакансию</a>
+    <a class="btn btn-solid top-cta" href="resume.pdf" download="Кукар_Ярослав_QA_Engineer.pdf">Скачать PDF</a>
 
     <button class="burger" type="button" aria-expanded="false" aria-controls="mnav">
       <span aria-hidden="true"></span><span aria-hidden="true"></span>
@@ -43,13 +46,13 @@
     </button>
   </div>
   <div class="mnav" id="mnav" hidden>
-    <a href="#vacancy">Вакансия</a>
-    <a href="#style">Стиль</a>
-    <a href="#idea">Идея</a>
-    <a href="#structure">Структура</a>
-    <a href="#honesty">Честность</a>
-    <a href="#build">Сборка</a>
-    <a href="https://rabota.by/vacancy/139911525" target="_blank" rel="noopener">Открыть вакансию</a>
+    <a href="#task">Задача</a>
+    <a href="#shift">Смена</a>
+    <a href="#artifacts">Артефакты</a>
+    <a href="#work">Опыт</a>
+    <a href="#match">Сверка</a>
+    <a href="#contact">Контакты</a>
+    <a href="resume.pdf" download>Скачать PDF</a>
   </div>
 </header>
 
@@ -59,239 +62,111 @@
   <section class="hero" id="top" aria-labelledby="h-h">
     <div class="wrap hero-grid">
       <div class="hero-main">
-        <p class="kicker">План · не финальная вёрстка · 1 декабря 2026</p>
-        <h1 id="h-h">Интерактивное резюме под вакансию QA&nbsp;Engineer в&nbsp;ТУССОН</h1>
+        <p class="kicker">Отклик на вакансию · Партизанский проспект, 19А · Минск</p>
+        <h1 id="h-h">Ярослав<br>Кукар</h1>
+        <p class="hero-role">QA Engineer · тестировщик</p>
         <p class="hero-lead">
-          Сначала план: что за чем, какими словами и что показывает интерактив.
-          Страница собрана в языке бренда ТУССОН — палитра, шрифты и геометрия
-          сняты с tusson.by замером, а не подобраны на глаз.
+          Три года проверяю чужие контракты и оформляю расхождения так, чтобы
+          разработчик брался без вопросов: 194 автотеста в SDK рекламных сетей,
+          приёмка REST API банковского HSM с баг-репортами в репозитории.
+          Ниже — как я читаю вашу задачу и одна смена на вашем публичном контуре.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-solid" href="#idea">Посмотреть интерактив</a>
-          <a class="link" href="#structure">Сразу к структуре</a>
+          <a class="btn btn-solid" href="#shift">Пройти QA-смену</a>
+          <a class="link" href="#match">Сверка с вакансией</a>
         </div>
-        <p class="hero-note">Пометки «снято 01.12.2026» означают: проверено в этот день на публичных страницах, без авторизации.</p>
+        <p class="hero-note">Работать готов выйти сразу: полная занятость 5/2, на месте работодателя. Студент 4 курса БГУИР — вакансия это допускает.</p>
       </div>
 
       <aside class="pass" aria-labelledby="pass-h">
-        <p class="pass-tag">Паспорт вакансии</p>
-        <h2 class="pass-title" id="pass-h">QA Engineer<br>Тестировщик</h2>
-        <p class="pass-sub">ООО «Туссон» · внедрение и сопровождение ПО<br>Минск, Партизанский проспект, 19А</p>
+        <p class="pass-tag">Кандидат</p>
+        <div class="pass-person">
+          <img class="pass-photo" src="assets/photo.jpg" alt="Ярослав Кукар" width="423" height="420">
+          <div>
+            <h2 class="pass-title" id="pass-h">Кукар<br>Ярослав</h2>
+            <p class="pass-sub">Минск · на месте работодателя</p>
+          </div>
+        </div>
         <dl class="pass-facts">
-          <div><dt>Доход</dt><dd>от 2 500 BYN на руки</dd></div>
-          <div><dt>График</dt><dd>5/2 · 8 часов · на месте</dd></div>
-          <div><dt>Опыт</dt><dd>не требуется</dd></div>
-          <div><dt>Активна</dt><dd>до 27.12.2026</dd></div>
+          <div><dt>Образование</dt><dd>БГУИР, ФИТУ · 4 курс</dd></div>
+          <div><dt>Специальность</dt><dd>Информационные системы и технологии</dd></div>
+          <div><dt>Выпуск</dt><dd>2027</dd></div>
+          <div><dt>Код</dt><dd><a href="https://github.com/Kerarty" target="_blank" rel="noopener">43 репозитория</a></dd></div>
         </dl>
-        <p class="pass-note">
-          Текст вакансии обрывается на «модернизировать технологические…».
-          Первый вопрос рекрутеру заложен в план — это и есть рабочий рефлекс тестировщика.
-        </p>
       </aside>
     </div>
-
-    <div class="wrap">
-      <div class="cand">
-        <div class="cand-main">
-          <p class="cand-tag">Кандидат</p>
-          <p class="cand-name">Кукар Ярослав</p>
-          <p class="cand-meta">Минск · БГУИР, ФИТУ · «Информационные системы и технологии» · 4 курс, 2023–2027 · выпуск 2027</p>
-        </div>
-        <div class="cand-cell">
-          <p class="cand-label">Подтверждается кодом</p>
-          <p class="cand-value">43 публичных репозитория</p>
-          <p class="cand-sub"><a href="https://github.com/Kerarty" target="_blank" rel="noopener">github.com/Kerarty</a></p>
-        </div>
-        <div class="cand-cell">
-          <p class="cand-label">QA и API</p>
-          <p class="cand-value">REST, Swagger, JSON/XML</p>
-          <p class="cand-sub">приёмка HSM, баг-репорты</p>
-        </div>
-        <div class="cand-cell">
-          <p class="cand-label">Код</p>
-          <p class="cand-value">Python · TypeScript · C# · Java</p>
-          <p class="cand-sub">скрипты, SDK, приложения</p>
-        </div>
-        <div class="cand-cell cand-cell-contact">
-          <p class="cand-label">Связь</p>
-          <p class="cand-value"><a href="tel:+375447838489">+375 44 783-84-89</a></p>
-          <p class="cand-sub"><a href="mailto:kukar.yar@gmail.com">kukar.yar@gmail.com</a> · <a href="https://t.me/Kerarty" target="_blank" rel="noopener">@Kerarty</a></p>
-        </div>
-      </div>
-    </div>
   </section>
 
-  <!-- ===== ЦИФРЫ КОМПАНИИ ===== -->
-  <section class="band" aria-label="Компания в открытых цифрах">
-    <div class="wrap band-in">
-      <p class="band-lead">Что видно о компании из открытых страниц</p>
-      <div class="band-grid">
-        <div><b>1992</b><span>год основания</span></div>
-        <div><b>350+</b><span>сотрудников</span></div>
-        <div><b>13</b><span>городов сервисной сети</span></div>
-        <div><b>13 000+</b><span>клиентов</span></div>
-      </div>
-      <p class="band-note">Источник — tusson.by. В резюме это контекст задачи, а не знание изнутри: так и подписано.</p>
-    </div>
-  </section>
-
-  <!-- ===== 01 ВАКАНСИЯ ===== -->
-  <section class="section" id="vacancy" aria-labelledby="vac-h">
+  <!-- ===== 01 ЗАДАЧА ===== -->
+  <section class="section" id="task" aria-labelledby="task-h">
     <div class="wrap">
       <header class="sec-head">
         <p class="sec-num">01</p>
         <div>
-          <h2 id="vac-h">Что на самом деле требует вакансия</h2>
+          <h2 id="task-h">Как я читаю вашу задачу</h2>
           <p class="sec-lead">
-            Пять обязанностей и четыре «плюса» — это не список навыков, а описание рабочего дня.
-            План строится так, чтобы каждая строка вакансии получила ответ с доказательством.
+            Три гипотезы о продукте, построенные по открытым страницам.
+            Это не знание внутреннего контура — это первое, что я спрошу,
+            когда получу доступ.
           </p>
         </div>
       </header>
 
       <div class="reqs">
         <article class="req">
-          <p class="req-tag">Обязанность</p>
-          <h3>Тестировать frontend и backend</h3>
-          <p>Ручной смоук публичных контуров, проверки форм и навигации, автотесты логики в своих проектах. Не регресс-ферма — это будет сказано прямо.</p>
-          <p class="req-proof">Доказательство: разбор главной и каталога ТУССОН, 194 unit-теста в SDK.</p>
+          <p class="req-tag">Гипотеза 1</p>
+          <h3>Кассы 3-в-1 и A90 — самый живой контур</h3>
+          <p>На сайте отдельная страница обновления ПО кассы A90 и требование работать с маркированными товарами. Значит, релизы здесь частые, а регресс перед выкладкой — обязательный.</p>
+          <p class="req-proof">Первый вопрос: как сейчас проверяется обновление на парке устройств и есть ли стенд с прошлой прошивкой?</p>
         </article>
         <article class="req">
-          <p class="req-tag">Обязанность</p>
-          <h3>Тестировать API</h3>
-          <p>REST и JSON/XML, Swagger, приёмочные проверки банковского HSM: расхождения реального API с документацией, оформленные как баг-репорты.</p>
-          <p class="req-proof">Доказательство: публичный репозиторий hsm-qa-scripts и README с находками.</p>
+          <p class="req-tag">Гипотеза 2</p>
+          <h3>Заявки и формы — это выручка, а не украшение</h3>
+          <p>Заказ звонка, консультация, регистрация по УНП, договор на обслуживание, заявка на установку с адресом и банком-эквайером. Каждая форма — лид.</p>
+          <p class="req-proof">Первый вопрос: что происходит с заявкой, если она упала на середине, и видит ли кто-то такие обрывы?</p>
         </article>
         <article class="req">
-          <p class="req-tag">Обязанность</p>
-          <h3>Вести внутреннюю документацию</h3>
-          <p>SRS, BPMN, README, отчёты о проверках. Привычка писать так, чтобы артефактом пользовался чужой человек без автора рядом.</p>
-          <p class="req-proof">Доказательство: 43 публичных репозитория с README и историей.</p>
-        </article>
-        <article class="req">
-          <p class="req-tag">Обязанность</p>
-          <h3>Баг-репорты и общение с разработчиками</h3>
-          <p>Отчёт с шагами, ожидаемым и фактическим поведением, окружением и severity — а не «не работает». Тон: гигиена продукта, не критика людей.</p>
-          <p class="req-proof">Доказательство: образец отчёта в разделе «Идея».</p>
-        </article>
-        <article class="req">
-          <p class="req-tag">Плюс</p>
-          <h3>Опыт, курсы, Linux, программирование</h3>
-          <p>Опыта штатного тестировщика и курсов нет — это написано, а не замаскировано. Linux: рабочая среда и CI на Ubuntu. Код: Python, TypeScript, C#, Java.</p>
-          <p class="req-proof">Доказательство: сверка из 12 строк со статусами «проверено / база есть / нет».</p>
-        </article>
-        <article class="req req-accent">
-          <p class="req-tag">Качества</p>
-          <h3>Внимание к мелочам и стрессоустойчивость</h3>
-          <p>Показываем не прилагательными, а поведением: нашёл 50 подписей без связи с полем на вашем сайте и не назвал это катастрофой. Расставил приоритеты.</p>
-          <p class="req-proof">Именно этот баланс и есть «внимательность + стрессоустойчивость».</p>
+          <p class="req-tag">Гипотеза 3</p>
+          <h3>Сервисная сеть в 13 городах задаёт масштаб регресса</h3>
+          <p>350+ сотрудников, 70+ сервисных машин, 13 000+ клиентов. Любой дефект в общем контуре размножается по городам, а не остаётся в Минске.</p>
+          <p class="req-proof">Первый вопрос: какие проверки обязательны перед выкладкой и кто принимает решение «выпускаем»?</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ===== 02 СТИЛЬ ===== -->
-  <section class="section section-alt" id="style" aria-labelledby="style-h">
+  <!-- ===== 02 СМЕНА ===== -->
+  <section class="section section-alt" id="shift" aria-labelledby="shift-h">
     <div class="wrap">
       <header class="sec-head">
         <p class="sec-num">02</p>
         <div>
-          <h2 id="style-h">Стиль: снято с tusson.by, а не придумано</h2>
+          <h2 id="shift-h">Одна QA-смена на публичном контуре</h2>
           <p class="sec-lead">
-            Палитра, шрифты и геометрия взяты из их же CSS и логотипа.
-            Ничего не копируется: в резюме не будет их логотипа, фотографий товаров и текстов —
-            только визуальный язык.
-          </p>
-        </div>
-      </header>
-
-      <div class="style-grid">
-        <div class="swatches">
-          <p class="mini-head">Цвета <span>и контраст на белом</span></p>
-          <ul class="sw-list">
-            <li><span class="sw" style="background:#2B6943"></span><b>#2B6943</b><i>6.55:1</i><em>брендовый зелёный: 26 060 пикселей логотипа</em></li>
-            <li><span class="sw" style="background:#157F3C"></span><b>#157F3C</b><i>5.08:1</i><em>hover и активные состояния</em></li>
-            <li><span class="sw" style="background:#25A354"></span><b>#25A354</b><i>3.26:1</i><em>только крупные плашки, не текст</em></li>
-            <li><span class="sw" style="background:#434448"></span><b>#434448</b><i>9.73:1</i><em>основной текст</em></li>
-            <li><span class="sw" style="background:#737373"></span><b>#737373</b><i>4.74:1</i><em>вторичный текст</em></li>
-            <li><span class="sw" style="background:#DCDCDC"></span><b>#DCDCDC</b><i>—</i><em>границы и линии</em></li>
-            <li><span class="sw" style="background:#F8F8F8;border-color:#dcdcdc"></span><b>#F8F8F8</b><i>—</i><em>фон страницы</em></li>
-            <li class="sw-warn"><span class="sw" style="background:#A5A5A5"></span><b>#A5A5A5</b><i>2.46:1</i><em>у них — плейсхолдеры; для текста не берём</em></li>
-          </ul>
-          <p class="mini-note">Контраст посчитан по WCAG. Где палитра бренда не проходит AA для текста, в резюме берётся затемнённый вариант — и это отмечено в коде.</p>
-        </div>
-
-        <div class="typeset">
-          <p class="mini-head">Типографика <span>их собственные файлы</span></p>
-          <div class="type-row">
-            <p class="type-sample type-bebas">Bebas Neue</p>
-            <p class="type-meta"><b>Заголовки.</b> 700 · uppercase · h1 77/88, h2 50/60, на мобиле 40/48 и 36/44. Кириллица в файле есть — проверено: 66 знаков.</p>
-          </div>
-          <div class="type-row">
-            <p class="type-sample type-rc">Roboto Condensed</p>
-            <p class="type-meta"><b>Основной текст.</b> 400 · 18px / 1.4. Именно этот шрифт стоит у них в body — не Inter.</p>
-          </div>
-          <div class="type-row">
-            <p class="type-sample type-inter">Inter</p>
-            <p class="type-meta"><b>Интерфейс.</b> 400/500/700 · кнопки, подписи, мелкие метки. 16px.</p>
-          </div>
-          <p class="mini-head mini-head-2">Геометрия</p>
-          <ul class="shape-list">
-            <li>Карточки — радиус <b>15px</b>, рамка <b>1px #DCDCDC</b>, белое на <b>#F8F8F8</b>.</li>
-            <li>Кнопки — высота <b>48px</b>, радиус <b>14px</b>, рамка внутри вместо тени.</li>
-            <li>Контейнер — <b>1520px</b> с полями <b>30px</b>; текстовая колонка — <b>1160px</b>.</li>
-          </ul>
-          <p class="mini-note">Шрифты лежат локально в <code>assets/fonts</code>. Ноль внешних запросов — страница открывается офлайн и не зависит от их сервера.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== 03 ИДЕЯ ===== -->
-  <section class="section" id="idea" aria-labelledby="idea-h">
-    <div class="wrap">
-      <header class="sec-head">
-        <p class="sec-num">03</p>
-        <div>
-          <h2 id="idea-h">Идея: одна QA-смена на публичном контуре</h2>
-          <p class="sec-lead">
-            Вместо «уверенный пользователь Jira» — шесть шагов рабочего цикла, которые можно
-            пройти пальцем. Объект проверки: публичные страницы ТУССОН. Ниже — рабочий прототип,
-            не картинка: переключай шаги.
+            Шесть шагов рабочего цикла. Объект — открытые страницы tusson.by, сняты
+            01.12.2026 без авторизации. Переключайте шаги: это не картинка.
           </p>
         </div>
       </header>
 
       <div class="shift">
         <div class="shift-tabs" role="tablist" aria-label="Шаги QA-смены" aria-orientation="vertical">
-          <button class="shift-tab" role="tab" id="t1" aria-selected="true" aria-controls="p1" tabindex="0">
-            <span>01</span> Смоук главной
-          </button>
-          <button class="shift-tab" role="tab" id="t2" aria-selected="false" aria-controls="p2" tabindex="-1">
-            <span>02</span> Формы и валидация
-          </button>
-          <button class="shift-tab" role="tab" id="t3" aria-selected="false" aria-controls="p3" tabindex="-1">
-            <span>03</span> Навигация и ссылки
-          </button>
-          <button class="shift-tab" role="tab" id="t4" aria-selected="false" aria-controls="p4" tabindex="-1">
-            <span>04</span> API и бэкенд
-          </button>
-          <button class="shift-tab" role="tab" id="t5" aria-selected="false" aria-controls="p5" tabindex="-1">
-            <span>05</span> Баг-репорт
-          </button>
-          <button class="shift-tab" role="tab" id="t6" aria-selected="false" aria-controls="p6" tabindex="-1">
-            <span>06</span> Триаж и регресс
-          </button>
+          <button class="shift-tab" role="tab" id="t1" aria-selected="true" aria-controls="p1" tabindex="0"><span>01</span> Смоук главной</button>
+          <button class="shift-tab" role="tab" id="t2" aria-selected="false" aria-controls="p2" tabindex="-1"><span>02</span> Формы и валидация</button>
+          <button class="shift-tab" role="tab" id="t3" aria-selected="false" aria-controls="p3" tabindex="-1"><span>03</span> Навигация и ссылки</button>
+          <button class="shift-tab" role="tab" id="t4" aria-selected="false" aria-controls="p4" tabindex="-1"><span>04</span> API и бэкенд</button>
+          <button class="shift-tab" role="tab" id="t5" aria-selected="false" aria-controls="p5" tabindex="-1"><span>05</span> Баг-репорт</button>
+          <button class="shift-tab" role="tab" id="t6" aria-selected="false" aria-controls="p6" tabindex="-1"><span>06</span> Триаж и регресс</button>
         </div>
 
         <div class="shift-panels">
           <article class="shift-panel" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0">
             <p class="shift-kicker">Шаг 01 · 10 минут</p>
-            <h3>Открываю главную и смотрю на неё глазами пользователя и поисковика</h3>
+            <h3>Открываю главную и смотрю глазами пользователя и поисковика</h3>
             <dl class="shift-dl">
               <div><dt>Что делаю</dt><dd>Проверяю загрузку, заголовки, изображения, метаданные, доступность с клавиатуры.</dd></div>
-              <div><dt>Что видно</dt><dd>47 изображений — и ни у одного нет <code>alt</code>. Ни одного <code>h1</code>: заголовки начинаются с <code>h2</code>. Нет <code>meta description</code> и Open Graph.</dd></div>
-              <div><dt>Зачем это вам</dt><dd>Это не «плохой сайт». Это проверяемый навык: за десять минут увидеть, что теряет продукт, и не назвать это пожаром.</dd></div>
+              <div><dt>Что вижу</dt><dd>47 изображений — ни у одного нет <code>alt</code>. Ни одного <code>h1</code>: заголовки начинаются с <code>h2</code>. Нет <code>meta description</code> и Open Graph.</dd></div>
+              <div><dt>Что это значит</dt><dd>Не «плохой сайт», а потерянный трафик и скринридеры без контекста. Проверяется за десять минут, чинится точечно.</dd></div>
             </dl>
             <p class="shift-chips"><span class="chip chip-p3">alt · 47</span><span class="chip chip-p3">h1 · 0</span><span class="chip chip-p4">meta · 0</span></p>
           </article>
@@ -301,8 +176,8 @@
             <h3>Прохожу формы: заявка, звонок, регистрация, договор</h3>
             <dl class="shift-dl">
               <div><dt>Что делаю</dt><dd>Иду по сценарию клиента: пустые поля, граничные значения, отправка, повторная отправка, клавиатура.</dd></div>
-              <div><dt>Что видно</dt><dd>На главной 64 подписи к полям, из них 50 не связаны с полем ни через <code>for</code>, ни вложенностью. Телефон — <code>type="text"</code>. Ни одного <code>required</code>, ни одного <code>aria-*</code>, 5 повторяющихся <code>id</code>.</dd></div>
-              <div><dt>Зачем это вам</dt><dd>Форма — это деньги: заявка на оборудование, заказ звонка, договор. Здесь дефект стоит не репутации, а лида.</dd></div>
+              <div><dt>Что вижу</dt><dd>На главной 64 подписи к полям, из них 50 не связаны с полем ни через <code>for</code>, ни вложенностью. Телефон — <code>type="text"</code>. Ни одного <code>required</code>, ни одного <code>aria-*</code>, 5 повторяющихся <code>id</code>.</dd></div>
+              <div><dt>Что это значит</dt><dd>Форма — это лид. Обрыв на середине или непонятная ошибка стоит не репутации, а заявки.</dd></div>
             </dl>
             <p class="shift-chips"><span class="chip chip-p3">labels · 50/64</span><span class="chip chip-p4">required · 0</span><span class="chip chip-p3">dup id · 5</span></p>
           </article>
@@ -312,8 +187,8 @@
             <h3>Проверяю, куда ведут ссылки и где кончается вёрстка</h3>
             <dl class="shift-dl">
               <div><dt>Что делаю</dt><dd>Кликаю меню и каталог, сверяю домены, проверяю PDF, поведение в новой вкладке.</dd></div>
-              <div><dt>Что видно</dt><dd>Каталог вынесен на поддомены <code>bank.</code> и <code>pos.</code> — выборочная проверка отдаёт 200. Три ссылки открываются в новой вкладке; <code>rel="noopener"</code> нет ни у одной, но внешняя из них только одна.</dd></div>
-              <div><dt>Зачем это вам</dt><dd>Показывает, что я различаю «сломанную вёрстку» и «так устроена маршрутизация». Это и есть анализ, а не сканирование.</dd></div>
+              <div><dt>Что вижу</dt><dd>Каталог вынесен на поддомены <code>bank.</code> и <code>pos.</code> — выборочная проверка отдаёт 200. Три ссылки открываются в новой вкладке; <code>rel="noopener"</code> нет ни у одной, но внешняя из них только одна.</dd></div>
+              <div><dt>Что это значит</dt><dd>Умею отличить «сломанную вёрстку» от «так устроена маршрутизация». Иначе половина отчёта — ложные находки.</dd></div>
             </dl>
             <p class="shift-chips"><span class="chip chip-p4">rel · 3</span><span class="chip chip-ok">поддомены · 200</span></p>
           </article>
@@ -323,8 +198,8 @@
             <h3>API и бэкенд: что видно снаружи, а что только в рабочем контуре</h3>
             <dl class="shift-dl">
               <div><dt>Что делаю</dt><dd>Смотрю на форму как на контракт: какие поля обязательны, что вернётся на пустое и граничное значение, можно ли отправить заявку дважды.</dd></div>
-              <div><dt>Что видно</dt><dd>Без авторизации внутренний API не проверить. Сайт на Bitrix; часть маршрутов живёт на поддоменах, и это нормально, а не баг. Гипотезы помечены как гипотезы.</dd></div>
-              <div><dt>Зачем это вам</dt><dd>Честная граница — сильнее выдуманной находки. В резюме будет список того, что проверю в первый рабочий день, а не имитация аудита.</dd></div>
+              <div><dt>Что вижу</dt><dd>Без авторизации внутренний API не проверить. Сайт на Bitrix; часть маршрутов живёт на поддоменах — это норма, а не дефект.</dd></div>
+              <div><dt>Что это значит</dt><dd>Честная граница сильнее выдуманной находки. В первый рабочий день начну с контрактов форм и кодов ответа — это и есть тест-план ниже.</dd></div>
             </dl>
             <p class="shift-chips"><span class="chip chip-ok">метод</span><span class="chip chip-p4">граница: без авторизации</span></p>
           </article>
@@ -338,7 +213,7 @@
                 <div><dt>Шаги</dt><dd>Открыть tusson.by → проверить разметку изображений.</dd></div>
                 <div><dt>Ожидаемо</dt><dd>У каждого изображения есть осмысленный <code>alt</code>.</dd></div>
                 <div><dt>Факт</dt><dd>47 изображений, атрибут <code>alt</code> отсутствует у всех.</dd></div>
-                <div><dt>Severity</dt><dd>Minor · доступность и SEO · не блокирует сценарий.</dd></div>
+                <div><dt>Severity</dt><dd>Minor · доступность и SEO · сценарий не блокирует.</dd></div>
                 <div><dt>Окружение</dt><dd>Chrome 120+, 1440×900, публичная главная, без авторизации.</dd></div>
               </dl>
             </div>
@@ -359,182 +234,275 @@
       </div>
 
       <p class="disclaimer">
-        Все наблюдения сняты 01.12.2026 с публичных страниц без авторизации и носят характер смоука, а не аудита.
-        В резюме они пойдут с этой же пометкой и только как демонстрация метода — тон выбран так, чтобы не выглядеть
-        проверкой работодателя. Решение, включать ли блок, — за тобой (раздел 07).
+        Наблюдения сняты 01.12.2026 с публичных страниц без авторизации: это смоук, а не аудит.
+        Показываю метод, а не оцениваю работу вашей команды. Если что-то из этого уже в работе —
+        тем лучше, значит, приоритеты совпали. Готов разобрать на встрече.
       </p>
     </div>
   </section>
 
-  <!-- ===== 04 СТРУКТУРА ===== -->
-  <section class="section section-alt" id="structure" aria-labelledby="str-h">
+  <!-- ===== 03 АРТЕФАКТЫ ===== -->
+  <section class="section" id="artifacts" aria-labelledby="art-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-num">03</p>
+        <div>
+          <h2 id="art-h">Четыре артефакта, а не «умею оформлять»</h2>
+          <p class="sec-lead">Вкладки: баг-репорт, чек-лист регресса, тест-план на первый день и проверки API. Всё можно открыть и потрогать.</p>
+        </div>
+      </header>
+
+      <div class="tabs" role="tablist" aria-label="Артефакты">
+        <button class="tab" role="tab" id="a1" aria-selected="true" aria-controls="q1" tabindex="0">Баг-репорт</button>
+        <button class="tab" role="tab" id="a2" aria-selected="false" aria-controls="q2" tabindex="-1">Чек-лист регресса</button>
+        <button class="tab" role="tab" id="a3" aria-selected="false" aria-controls="q3" tabindex="-1">Тест-план</button>
+        <button class="tab" role="tab" id="a4" aria-selected="false" aria-controls="q4" tabindex="-1">API-проверки</button>
+      </div>
+
+      <div class="tabpanels">
+        <article class="tabpanel" role="tabpanel" id="q1" aria-labelledby="a1" tabindex="0">
+          <div class="bug bug-lg">
+            <p class="bug-head"><b>QA-18</b> Подписи полей не связаны с полями в формах заявок</p>
+            <dl class="bug-dl">
+              <div><dt>Предусловие</dt><dd>Публичная главная, форма «Заказать звонок».</dd></div>
+              <div><dt>Шаги</dt><dd>1. Открыть главную. 2. Перейти к форме. 3. Кликнуть по подписи «Название организации/имя». 4. Проверить, получило ли поле фокус.</dd></div>
+              <div><dt>Ожидаемо</dt><dd>Клик по подписи переводит фокус в связанное поле; скринридер объявляет название поля.</dd></div>
+              <div><dt>Факт</dt><dd>Из 64 подписей 50 не связаны с полем: нет <code>for</code>, поле не вложено. Фокус не переходит.</dd></div>
+              <div><dt>Severity</dt><dd>Minor</dd></div>
+              <div><dt>Приоритет</dt><dd>P3 — доступность и удобство, сценарий отправки не блокируется.</dd></div>
+              <div><dt>Окружение</dt><dd>Chrome 120+, 1440×900, публичная главная, без авторизации.</dd></div>
+              <div><dt>Рекомендация</dt><dd>Связать через <code>id</code> + <code>for</code> или обернуть поле в <code>label</code>; добавить <code>autocomplete</code> для имени и телефона.</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="tabpanel" role="tabpanel" id="q2" aria-labelledby="a2" tabindex="0" hidden>
+          <div class="check-table-wrap">
+            <table class="check-table">
+              <caption class="visually-hidden">Чек-лист регресса публичного контура</caption>
+              <thead><tr><th scope="col">№</th><th scope="col">Проверка</th><th scope="col">Что считается провалом</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td>Главная открывается, шрифты и изображения на месте</td><td>битое изображение, FOUT с пустым заголовком</td></tr>
+                <tr><td>2</td><td>Меню и каталог: переход на поддомены bank./pos.</td><td>404 или потеря сессии</td></tr>
+                <tr><td>3</td><td>Форма «Заказать звонок»: пустая отправка</td><td>уходит пустая заявка или нет сообщения об ошибке</td></tr>
+                <tr><td>4</td><td>Форма консультации: граничные значения полей</td><td>обрезанный текст, потеря введённого</td></tr>
+                <tr><td>5</td><td>Регистрация по УНП: неверный формат</td><td>валидация молчит или пропускает мусор</td></tr>
+                <tr><td>6</td><td>Заявка на установку: адрес, банк-эквайер, оператор</td><td>нельзя отправить без обязательного поля</td></tr>
+                <tr><td>7</td><td>Повторная отправка той же формы</td><td>задваивается заявка</td></tr>
+                <tr><td>8</td><td>PDF-документы открываются</td><td>404 или битый файл</td></tr>
+                <tr><td>9</td><td>Клавиатура: Tab по форме и меню</td><td>фокус уходит в никуда или залипает</td></tr>
+                <tr><td>10</td><td>Мобильная ширина 390px</td><td>горизонтальный скролл, обрезанная кнопка</td></tr>
+                <tr><td>11</td><td>Заголовки страницы: один h1, без пропусков</td><td>заголовков нет или структура ломается</td></tr>
+                <tr><td>12</td><td>Изображения: alt у значимых</td><td>пустой alt у логотипа и логотипов партнёров</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="tabpanel" role="tabpanel" id="q3" aria-labelledby="a3" tabindex="0" hidden>
+          <div class="plan-art">
+            <p class="plan-art-head">Тест-план на первый рабочий день</p>
+            <div class="plan-art-body">
+              <div>
+                <p class="plan-art-label">Цель</p>
+                <p>Понять, что уже покрыто, где узкие места и что можно проверить без доступа к коду.</p>
+              </div>
+              <div>
+                <p class="plan-art-label">Порядок</p>
+                <ol>
+                  <li>Получить доступы: тестовый контур, трекер, документация, список окружений.</li>
+                  <li>Прочитать последние 20 задач тестирования и 10 баг-репортов — понять язык команды.</li>
+                  <li>Пройти критический путь: заявка → обработка → подтверждение.</li>
+                  <li>Сверить контракты форм с документацией: обязательность, типы, коды ответа.</li>
+                  <li>Проверить граничные значения и повторную отправку.</li>
+                  <li>Зафиксировать три вопроса, которые мешают проверять, — до конца дня.</li>
+                </ol>
+              </div>
+              <div>
+                <p class="plan-art-label">Результат дня</p>
+                <p>Список: что работает, что не проверено и почему, три вопроса команде. Не «изучил продукт», а рабочий документ.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tabpanel" role="tabpanel" id="q4" aria-labelledby="a4" tabindex="0" hidden>
+          <div class="code-art">
+            <p class="code-art-head">Как я читаю документацию и оформляю расхождение</p>
+            <pre class="code"><code><span class="c-com"># Из приёмки REST API банковского HSM (репозиторий hsm-qa-scripts)</span>
+<span class="c-com"># Документация называет поле опциональным — фактически без него 400.</span>
+
+<span class="c-key">def</span> <span class="c-fn">probe_optional_field</span>(session, payload):
+    <span class="c-str">"""Проверяем: поле помечено optional, но сервер его требует."""</span>
+    body = {k: v <span class="c-key">for</span> k, v <span class="c-key">in</span> payload.items() <span class="c-key">if</span> k != <span class="c-str">"sensor_type"</span>}
+    r = session.post(<span class="c-str">"/api/v1/readings"</span>, json=body)
+    <span class="c-key">if</span> r.status_code == <span class="c-num">400</span>:
+        <span class="c-key">return</span> {
+            <span class="c-str">"title"</span>: <span class="c-str">"Опциональное поле обязательно"</span>,
+            <span class="c-str">"expected"</span>: <span class="c-str">"201 Created без поля"</span>,
+            <span class="c-str">"actual"</span>: <span class="c-str">"400 Bad Request"</span>,
+            <span class="c-str">"severity"</span>: <span class="c-str">"Major — ломает интеграцию по спецификации"</span>,
+        }</code></pre>
+            <ul class="code-list">
+              <li><b>Метод.</b> Каждое «опциональное» поле проверяется отдельно: убираю и смотрю код ответа.</li>
+              <li><b>Оформление.</b> Расхождение идёт в README как дефект: ожидаемо, фактически, severity, что ломает.</li>
+              <li><b>Результат.</b> Три расхождения в документированном API: обязательность, коды типов, формат байтового поля.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 04 ОПЫТ ===== -->
+  <section class="section section-alt" id="work" aria-labelledby="work-h">
     <div class="wrap">
       <header class="sec-head">
         <p class="sec-num">04</p>
         <div>
-          <h2 id="str-h">Структура резюме: семь экранов, 6–8 минут</h2>
-          <p class="sec-lead">Каждый блок отвечает на вопрос, который рекрутер задаёт молча. Порядок — не «обо мне», а «как я решу вашу задачу».</p>
+          <h2 id="work-h">Где эти навыки уже работали</h2>
+          <p class="sec-lead">Каждый проект — с указанием, что именно делал и чем подтверждается. Где ссылки нет, сказано почему.</p>
         </div>
       </header>
 
-      <div class="table-wrap">
-        <table class="tbl">
-          <caption class="visually-hidden">Блоки резюме, их содержание и интерактив</caption>
-          <thead>
-            <tr><th scope="col">Блок</th><th scope="col">Что на экране</th><th scope="col">Интерактив</th><th scope="col">Время</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">00 · Герой</th><td>Имя, роль, рамка задачи; паспорт вакансии; фото; кнопки «смотреть смену» и PDF.</td><td>Быстрый переход к интерактиву</td><td>30 сек</td></tr>
-            <tr><th scope="row">01 · Как читаю задачу</th><td>Три гипотезы о продукте: кассы 3-в-1 и A90, банкоматы и ДМ, сервисная сеть в 13 городах. У каждой — первый вопрос.</td><td>Раскрытие гипотезы</td><td>1 мин</td></tr>
-            <tr><th scope="row">02 · QA-смена</th><td>Шесть шагов цикла на публичном контуре ТУССОН с находками и приоритетами.</td><td>Переключение шагов, баг-репорт</td><td>3 мин</td></tr>
-            <tr><th scope="row">03 · Артефакты</th><td>Четыре вкладки: баг-репорт, чек-лист регресса, тест-план, описание API-проверок.</td><td>Вкладки, копирование отчёта</td><td>1,5 мин</td></tr>
-            <tr><th scope="row">04 · Опыт</th><td>Пять проектов с указанием, что именно делал и чем подтверждается.</td><td>Ссылки на репозитории</td><td>1 мин</td></tr>
-            <tr><th scope="row">05 · Сверка</th><td>12 строк: требование → честный статус → доказательство.</td><td>Фильтр по статусу</td><td>1 мин</td></tr>
-            <tr><th scope="row">06 · Контакты</th><td>Телефон, email, Telegram, GitHub, PDF одной кнопкой.</td><td>Скачивание PDF</td><td>15 сек</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <div class="projects">
+        <article class="project">
+          <div class="proj-top"><p class="proj-code">SDK-PA</p><p class="proj-kind">TypeScript · 11 систем · 194 теста</p></div>
+          <h3>SDK playable-рекламы: требования чужих контрактов</h3>
+          <p>Игра не знает, в какую рекламную сеть уходит действие. У каждой сети свой контракт: размер, внешние запросы, обязательные вызовы. Свёл в единый фасад и автоматическую проверку сборки.</p>
+          <p class="proj-proof">Доказательство: <a href="https://github.com/Kerarty/playble-ads" target="_blank" rel="noopener">github.com/Kerarty/playble-ads</a> — 194 unit-теста и spec-check.</p>
+        </article>
 
-      <div class="artifacts">
-        <article class="art"><p class="art-tag">Артефакт 1</p><h3>Баг-репорт</h3><p>ID, шаги, ожидаемо/факт, severity, окружение. Один реальный отчёт лучше пяти «умею оформлять».</p></article>
-        <article class="art"><p class="art-tag">Артефакт 2</p><h3>Чек-лист регресса</h3><p>12 пунктов по публичному контуру: главная, меню, каталог, три формы, PDF, мобильная ширина.</p></article>
-        <article class="art"><p class="art-tag">Артефакт 3</p><h3>Тест-план на день</h3><p>Что проверяю в первый рабочий день: контракты форм, коды, граничные значения, повторная отправка.</p></article>
-        <article class="art"><p class="art-tag">Артефакт 4</p><h3>API-проверки</h3><p>Python + REST: как читаю документацию и оформляю расхождение «описано опциональным — фактически обязательное».</p></article>
+        <article class="project">
+          <div class="proj-top"><p class="proj-code">QA-HSM</p><p class="proj-kind">Python · REST · SoftFx</p></div>
+          <h3>Приёмочные проверки API банковского HSM</h3>
+          <p>Скрипты отправки показаний датчиков через REST API. Ценный побочный результат — расхождения реального API с документацией: обязательность «опциональных» полей, числовые коды типов, формат byte-array.</p>
+          <p class="proj-proof">Доказательство: <a href="https://github.com/Kerarty/hsm-qa-scripts" target="_blank" rel="noopener">github.com/Kerarty/hsm-qa-scripts</a> — баг-репорты в README.</p>
+        </article>
+
+        <article class="project">
+          <div class="proj-top"><p class="proj-code">DIPL-001</p><p class="proj-kind">C# · Unity 6 · диплом</p></div>
+          <h3>«Механизм»: цикл заказа от звонка до акта</h3>
+          <p>Производственная симуляция завода: полный цикл заказа, документо-ориентированный интерфейс — бланки, ведомости, паспорта изделий, контроль ОТК. Формулы баланса вынесены из логики: цифра в интерфейсе и цифра в сохранении считаются одной функцией.</p>
+          <p class="proj-proof proj-restricted">Репозиторий закрыт — покажу на встрече. 161 smoke-проверка и 76 тестов формул.</p>
+        </article>
+
+        <article class="project">
+          <div class="proj-top"><p class="proj-code">KP-SALON</p><p class="proj-kind">Java · MySQL · курсовая</p></div>
+          <h3>Учётная система с тремя ролями</h3>
+          <p>Клиент-серверная система парикмахерской: администратор, сотрудник, клиент — три набора прав и сценариев. Многопоточный сервер, DAO-слой над MySQL, 11 классов протокола, пояснительная записка по стандарту вуза.</p>
+          <p class="proj-proof proj-restricted">Исходники локальные — покажу на встрече. Защита 2025.</p>
+        </article>
+
+        <article class="project project-wide">
+          <div class="proj-top"><p class="proj-code">WEB-20</p><p class="proj-kind">TypeScript · Vite · GitHub Pages</p></div>
+          <h3>Двадцать приложений, доведённых до публикации</h3>
+          <p>Игры, дашборды и интерактивные резюме — каждое с релизом, README и CI. Привычка, которая переносится в тестирование: доводить артефакт до состояния, когда им может воспользоваться чужой человек без автора рядом.</p>
+          <p class="proj-proof">Доказательство: <a href="https://github.com/Kerarty" target="_blank" rel="noopener">github.com/Kerarty</a></p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- ===== 05 ЧЕСТНОСТЬ ===== -->
-  <section class="section" id="honesty" aria-labelledby="hon-h">
+  <!-- ===== 05 СВЕРКА ===== -->
+  <section class="section" id="match" aria-labelledby="match-h">
     <div class="wrap">
       <header class="sec-head">
         <p class="sec-num">05</p>
         <div>
-          <h2 id="hon-h">Честность: что заявляем и что нет</h2>
+          <h2 id="match-h">Сверка с требованиями вакансии</h2>
           <p class="sec-lead">
+            Двенадцать строк: требование → честный статус → доказательство.
             Вакансия открыта студентам последнего курса — врать не нужно и опасно.
-            Каждый статус ниже либо подтверждается ссылкой, либо помечен «нет».
           </p>
         </div>
       </header>
 
+      <div class="match-filters" role="group" aria-label="Фильтр по статусу">
+        <button class="filter is-on" type="button" data-filter="all" aria-pressed="true">Все <span>12</span></button>
+        <button class="filter" type="button" data-filter="yes" aria-pressed="false">Проверено <span>5</span></button>
+        <button class="filter" type="button" data-filter="part" aria-pressed="false">База есть <span>4</span></button>
+        <button class="filter" type="button" data-filter="no" aria-pressed="false">Нет <span>3</span></button>
+      </div>
+
       <div class="table-wrap">
-        <table class="tbl tbl-status">
-          <caption class="visually-hidden">Статусы по пунктам вакансии</caption>
+        <table class="tbl tbl-match">
+          <caption class="visually-hidden">Сверка требований вакансии со статусами и доказательствами</caption>
           <thead>
-            <tr><th scope="col">Пункт вакансии</th><th scope="col">Что есть на самом деле</th><th scope="col">Как написано в резюме</th><th scope="col">Статус</th></tr>
+            <tr><th scope="col">Требование</th><th scope="col">Статус</th><th scope="col">Чем подтверждается</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Опыт тестировщиком</th><td>Штатной должности не было. Есть QA-скрипты для API банковского HSM и баг-репорты в README.</td><td>«Проектные проверки, не штатная должность»</td><td><span class="badge badge-part">проект</span></td></tr>
-            <tr><th scope="row">Курсы тестировщика</th><td>Не проходил.</td><td>«Не проходил; база — практика и документация»</td><td><span class="badge badge-no">нет</span></td></tr>
-            <tr><th scope="row">Знание Linux</th><td>Ubuntu как среда CI и упаковки; администрированием не занимался.</td><td>«Рабочая среда и CI, не администрирование»</td><td><span class="badge badge-part">база</span></td></tr>
-            <tr><th scope="row">Навыки программирования</th><td>Python, TypeScript, C#, Java. 43 публичных репозитория.</td><td>«Скрипты и приложения, ссылки на код»</td><td><span class="badge badge-yes">проверено</span></td></tr>
-            <tr><th scope="row">Тестирование API</th><td>REST, JSON/XML, Swagger, SOAP/WSDL — в проектах и приёмке HSM.</td><td>«Приёмочные проверки, не нагрузка»</td><td><span class="badge badge-yes">проверено</span></td></tr>
-            <tr><th scope="row">Frontend и backend</th><td>Ручной смоук публичных контуров; автотесты логики в SDK и дипломе.</td><td>«Смоук и автотесты, не регресс-ферма»</td><td><span class="badge badge-part">база</span></td></tr>
-            <tr><th scope="row">Внутренняя документация</th><td>SRS, BPMN, README, отчёты; артефакты лежат в репозиториях.</td><td>«Пишу так, чтобы пользовался другой»</td><td><span class="badge badge-yes">проверено</span></td></tr>
-            <tr><th scope="row">Автотесты UI (Selenium/Playwright)</th><td>Нет. Не заявляю.</td><td>Прямо: «не использовал»</td><td><span class="badge badge-no">нет</span></td></tr>
-            <tr><th scope="row">Нагрузочное тестирование</th><td>Нет.</td><td>Прямо: «нет опыта»</td><td><span class="badge badge-no">нет</span></td></tr>
+            <tr data-status="yes"><th scope="row">Высшее/среднее образование; студенты последнего курса</th><td><span class="badge badge-yes">проверено</span></td><td>БГУИР, ФИТУ, 4 курс, выпуск 2027</td></tr>
+            <tr data-status="yes"><th scope="row">Продвинутый пользователь ПК, администратор</th><td><span class="badge badge-yes">проверено</span></td><td>Свои окружения, CI, установка и настройка инструментов; 43 репозитория</td></tr>
+            <tr data-status="part"><th scope="row">Опыт работы тестировщиком</th><td><span class="badge badge-part">проект</span></td><td>Приёмка API HSM и баг-репорты; штатной должности не было — говорю прямо</td></tr>
+            <tr data-status="no"><th scope="row">Оконченные курсы тестировщика</th><td><span class="badge badge-no">нет</span></td><td>Не проходил. База — практика и документация</td></tr>
+            <tr data-status="part"><th scope="row">Знание ОС Linux</th><td><span class="badge badge-part">база</span></td><td>Ubuntu как среда CI и упаковки; администрированием не занимался</td></tr>
+            <tr data-status="yes"><th scope="row">Навыки программирования</th><td><span class="badge badge-yes">проверено</span></td><td>Python, TypeScript, C#, Java — код открыт на GitHub</td></tr>
+            <tr data-status="yes"><th scope="row">Тестирование API</th><td><span class="badge badge-yes">проверено</span></td><td>REST, JSON/XML, Swagger, SOAP/WSDL; приёмка HSM, расхождения с документацией</td></tr>
+            <tr data-status="part"><th scope="row">Тестирование frontend и backend</th><td><span class="badge badge-part">база</span></td><td>Ручной смоук публичных контуров, автотесты логики; не регресс-ферма</td></tr>
+            <tr data-status="yes"><th scope="row">Ведение внутренней документации</th><td><span class="badge badge-yes">проверено</span></td><td>README, SRS, BPMN, отчёты о проверках — артефакты в репозиториях</td></tr>
+            <tr data-status="yes"><th scope="row">Составление баг-репортов и общение с разработчиками</th><td><span class="badge badge-yes">проверено</span></td><td>Шаблон в разделе 03: шаги, ожидаемо/факт, severity, окружение</td></tr>
+            <tr data-status="part"><th scope="row">Быстрая реакция, анализ критических ситуаций</th><td><span class="badge badge-part">база</span></td><td>Проверяю приоритеты в смене: формы → SEO → мелочи</td></tr>
+            <tr data-status="no"><th scope="row">Автотесты UI (Selenium/Playwright), нагрузка</th><td><span class="badge badge-no">нет</span></td><td>Не использовал. Готов освоить в работе</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="disclaimer">Пустые клетки честнее выдуманных. Вакансия это позволяет: «студенты последнего курса независимо от опыта».</p>
+
+      <div class="verdict">
+        <div class="verdict-main">
+          <p class="verdict-tag">Если коротко</p>
+          <p class="verdict-text">
+            Формально я не тестировщик со стажем, и в двух строках это написано прямо.
+            Зато у меня есть привычка, которая для этой роли важнее: доводить проверку
+            до артефакта, которым пользуется другой человек. Пять строк «проверено» —
+            это открытый код, четыре «база есть» — честная граница, три «нет» — то,
+            чему готов учиться.
+          </p>
+        </div>
+        <div class="verdict-facts">
+          <div><b>194</b><span>автотеста в SDK</span></div>
+          <div><b>43</b><span>публичных репозитория</span></div>
+          <div><b>12</b><span>пунктов регресса</span></div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ===== 06 СБОРКА ===== -->
-  <section class="section section-alt" id="build" aria-labelledby="bld-h">
+  <!-- ===== 06 КОНТАКТЫ ===== -->
+  <section class="section section-alt" id="contact" aria-labelledby="con-h">
     <div class="wrap">
       <header class="sec-head">
         <p class="sec-num">06</p>
         <div>
-          <h2 id="bld-h">Сборка, проверки и сроки</h2>
-          <p class="sec-lead">Тот же стек, что в предыдущих резюме: один HTML, один CSS, один JS. Без сборки, без зависимостей, без внешних запросов.</p>
+          <h2 id="con-h">Готов встретиться на Партизанском, 19А</h2>
+          <p class="sec-lead">
+            Полная занятость, график 5/2, работа на месте работодателя. Выйти могу сразу.
+            На встречу принесу схему смены и разберу её с вашей командой.
+          </p>
         </div>
       </header>
 
-      <div class="build-grid">
-        <div class="build-col">
-          <p class="mini-head">Файлы</p>
-          <ul class="file-list">
-            <li><code>index.html</code><span>резюме, интерактив, сверка</span></li>
-            <li><code>styles.css</code><span>дизайн-система, адаптив, печать</span></li>
-            <li><code>app.js</code><span>шаги смены, вкладки, меню</span></li>
-            <li><code>print.html</code><span>отдельная вёрстка на 2 страницы A4</span></li>
-            <li><code>resume.pdf</code><span>готовый PDF для отклика</span></li>
-            <li><code>assets/fonts</code><span>Bebas, Roboto Condensed, Inter</span></li>
-            <li><code>assets/photo.jpg</code><span>портрет</span></li>
-            <li><code>README.md</code><span>что внутри и почему так</span></li>
-          </ul>
-        </div>
-
-        <div class="build-col">
-          <p class="mini-head">Проверки перед отправкой</p>
-          <ul class="check-list">
-            <li>Нет горизонтального скролла на 1440, 1024, 768, 390.</li>
-            <li>Контраст текста — WCAG AA, 0 нарушений.</li>
-            <li>Тап-таргеты на мобиле ≥ 44px.</li>
-            <li>Один <code>h1</code>, уровни без пропусков, у всех изображений <code>alt</code>.</li>
-            <li>Вкладки: <code>role</code>, <code>aria-selected</code>, стрелки клавиатуры.</li>
-            <li><code>prefers-reduced-motion</code> отключает анимации.</li>
-            <li>Печатная версия — 2 страницы A4, без обрезанных блоков.</li>
-            <li>Скриншоты 1440 и 390 в <code>shots/</code> для README.</li>
-          </ul>
-        </div>
-
-        <div class="build-col">
-          <p class="mini-head">Оценка работы</p>
-          <ul class="time-list">
-            <li><b>3–4 ч</b><span>каркас и дизайн-система</span></li>
-            <li><b>3–4 ч</b><span>контент и сверка с вакансией</span></li>
-            <li><b>4–5 ч</b><span>интерактив QA-смены</span></li>
-            <li><b>2 ч</b><span>печать и PDF</span></li>
-            <li><b>2–3 ч</b><span>проверки и скриншоты</span></li>
-          </ul>
-          <p class="mini-note">Итого 14–18 часов: два-три вечера. Оценка рабочая, не «под ключ за час».</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== 07 РЕШЕНИЯ ===== -->
-  <section class="section" id="decisions" aria-labelledby="dec-h">
-    <div class="wrap">
-      <header class="sec-head">
-        <p class="sec-num">07</p>
-        <div>
-          <h2 id="dec-h">Что нужно решить до вёрстки</h2>
-          <p class="sec-lead">Три вопроса, которые меняют содержание. Мои рекомендации — рядом, но решение твоё.</p>
-        </div>
-      </header>
-
-      <div class="dec-grid">
-        <article class="dec">
-          <p class="dec-tag">Решение 1</p>
-          <h3>Блок находок на их сайте</h3>
-          <p><b>Рекомендую: включить, смягчив.</b> Четыре находки уровня minor, с методом и пометкой «смоук, не аудит». Это самое сильное доказательство навыка — и одновременно риск выглядеть назидательно.</p>
-          <p class="dec-alt">Альтернативы: только метод без выводов · убрать блок совсем.</p>
-        </article>
-        <article class="dec">
-          <p class="dec-tag">Решение 2</p>
-          <h3>Фото и контакты</h3>
-          <p>Нужен актуальный портрет и подтверждение: телефон <b>+375 44 783-84-89</b>, email <b>kukar.yar@gmail.com</b>, Telegram <b>@Kerarty</b>, GitHub <b>Kerarty</b>.</p>
-          <p class="dec-alt">Если фото не нужно — герой собирается на типографике, без портрета.</p>
-        </article>
-        <article class="dec">
-          <p class="dec-tag">Решение 3</p>
-          <h3>Канал отправки</h3>
-          <p><b>Рекомендую: GitHub Pages + PDF + отклик на rabota.by.</b> Ссылка на живую страницу в сопроводительном, PDF — во вложении, чтобы рекрутер видел резюме даже без интернета.</p>
-          <p class="dec-alt">Альтернатива: только PDF, без публичной ссылки.</p>
-        </article>
-      </div>
-
-      <div class="next">
-        <p class="next-tag">Дальше</p>
-        <ol>
-          <li>Ты подтверждаешь три решения — дальше собираю резюме, а не план.</li>
-          <li>Пишу контент под сверку: 12 строк, каждая с доказательством или честным «нет».</li>
-          <li>Собираю интерактив, печать и PDF; проверяю на четырёх ширинах и отдаю ссылку.</li>
-        </ol>
+      <div class="contacts">
+        <a class="contact" href="tel:+375447838489">
+          <span class="contact-label">Телефон</span>
+          <span class="contact-value">+375 44 783-84-89</span>
+        </a>
+        <a class="contact" href="mailto:kukar.yar@gmail.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">kukar.yar@gmail.com</span>
+        </a>
+        <a class="contact" href="https://t.me/Kerarty" target="_blank" rel="noopener">
+          <span class="contact-label">Telegram</span>
+          <span class="contact-value">@Kerarty</span>
+        </a>
+        <a class="contact" href="https://github.com/Kerarty" target="_blank" rel="noopener">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/Kerarty</span>
+        </a>
+        <a class="contact contact-pdf" href="resume.pdf" download="Кукар_Ярослав_QA_Engineer.pdf">
+          <span class="contact-label">Резюме</span>
+          <span class="contact-value">Скачать PDF</span>
+        </a>
       </div>
     </div>
   </section>
@@ -545,7 +513,7 @@
   <div class="wrap foot-in">
     <div>
       <p class="foot-name">Кукар Ярослав</p>
-      <p class="foot-role">QA Engineer · план резюме для ООО «Туссон»</p>
+      <p class="foot-role">QA Engineer · отклик в ООО «Туссон»</p>
     </div>
     <div class="foot-links">
       <a href="tel:+375447838489">+375 44 783-84-89</a>
@@ -555,8 +523,8 @@
     </div>
   </div>
   <div class="wrap foot-note">
-    <p>Это план и прототип, а не резюме. Визуальный язык — tusson.by: палитра, шрифты и геометрия сняты замером. Логотип, фотографии товаров и тексты компании не используются.</p>
-    <p>1 декабря 2026 · сверено с вакансией <a href="https://rabota.by/vacancy/139911525" target="_blank" rel="noopener">139911525</a></p>
+    <p>Наблюдения на публичном контуре сняты 1 декабря 2026 без авторизации и подаются как смоук, а не аудит. Тексты вакансии и данные о компании — из открытых источников.</p>
+    <p>Вёрстка в визуальном языке бренда: палитра и шрифты сняты с tusson.by замером; логотип и материалы компании не используются. <a href="plan.html">План резюме</a></p>
   </div>
 </footer>
 
