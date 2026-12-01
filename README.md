@@ -1,5 +1,7 @@
 # План интерактивного резюме — QA Engineer, ООО «Туссон»
 
+**Живая версия:** https://kerarty.github.io/cv-tusson/
+
 **Кандидат:** Ярослав Кукар · Минск · [t.me/Kerarty](https://t.me/Kerarty) · [github.com/Kerarty](https://github.com/Kerarty)
 **Вакансия:** [QA Engineer/Тестировщик, rabota.by/139911525](https://rabota.by/vacancy/139911525) · от 2 500 BYN на руки · Партизанский проспект, 19А · до 27.12.2026
 **Статус:** план и рабочий прототип. Финальной вёрстки резюме здесь нет — и это осознанно.
